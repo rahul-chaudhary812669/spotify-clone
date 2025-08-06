@@ -1,0 +1,13 @@
+
+<svg width="50" height="50" viewBox="0 0 50 50" aria-label="Close" role="img"
+     xmlns="http://www.w3.org/2000/svg" style="cursor:pointer; pointer-events: all;">
+  <title>Close</title>
+  <!-- invisible full-area target so clicks anywhere count -->
+  <rect width="50" height="50" fill="transparent"/>
+  <circle cx="25" cy="25" r="24" fill="none" stroke="white" stroke-width="2"/>
+  <g stroke="white" stroke-width="4" stroke-linecap="round">
+    <line x1="17" y1="17" x2="33" y2="33"/>
+    <line x1="33" y1="17" x2="17" y2="33"/>
+  </g>
+</svg>
+
